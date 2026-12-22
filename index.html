@@ -76,11 +76,12 @@
 
     <section id="features" aria-labelledby="features-title">
       <div class="wrap">
-        <div class="usp">
+        <div class="split usp">
           <article class="usp-main">
             <h2 class="big">Private</h2>
             <p>Your voice and your data never leave your device. VoiceBrowser understands you on your own device, uploads nothing you say and needs no account.</p>
           </article>
+          <div class="pair">
           <article>
             <h3 class="big">Offline</h3>
             <p>Hearing you needs no internet, so it keeps working even with low connectivity or none at all.</p>
@@ -89,43 +90,32 @@
             <h3 class="big">Customizable</h3>
             <p>It works for everyone. If you like, you can personalize it to your own accent. Those recordings stay on your device and never leave it.</p>
           </article>
+          </div>
         </div>
-        <div class="intro">
-          <h2 class="big" id="features-title">What it can do</h2>
-          <p>Ask for what you want, the way you would ask a friend sitting next to you. VoiceBrowser handles the browsing.</p>
-        </div>
+        <div class="split">
+          <div class="rail">
+            <h2 class="big" id="features-title">What it <br>can do</h2>
+            <p>Ask for what you want, the way you would ask a friend sitting next to you. VoiceBrowser handles the browsing.</p>
+          </div>
         <div class="features">
-          <article>
-            <h3>Talk the way you talk</h3>
-            <p>Full sentences work. Say <q>show me some cute cat videos on YouTube</q> and it takes you there.</p>
-          </article>
           <article>
             <h3>Several steps in one go</h3>
             <p><q>Open a new tab and search for paneer butter masala recipe</q> is one request. It works through every step for you.</p>
           </article>
           <article>
-            <h3>No keyboard, no mouse</h3>
+            <h3>Fully hands free</h3>
             <p>Open links, press buttons, fill in boxes and move through pages just by speaking. A real help for sore wrists, busy hands or anyone who finds typing hard.</p>
           </article>
           <article>
-            <h3>Your accent, if you want</h3>
-            <p>It understands you from day one. For an even better fit, read 30 short lines once and it tunes itself to the way you speak, including names like Indiranagar and Hauz Khas.</p>
-          </article>
-          <article>
-            <h3>Windows, Mac and Android</h3>
-            <p>Uses Edge on Windows and your own Safari on a Mac, with your logins and bookmarks. The Android app has its own browser built in.</p>
+            <h3>Speech on your device</h3>
+            <p>The speech model runs right on your own device instead of a distant server, so there is no cloud between you and your browser.</p>
           </article>
           <article>
             <h3>Open source and transparent</h3>
             <p>The full code is public on <a href="https://github.com/Haryaksh1/Experiments/tree/main/voice-browser">GitHub</a>. See exactly how it listens and what it does before you install it.</p>
           </article>
         </div>
-        <dl class="spec" aria-label="VoiceBrowser at a glance">
-          <div><dt>Speech</dt><dd>On your device</dd></div>
-          <div><dt>Internet</dt><dd>Not needed to hear you</dd></div>
-          <div><dt>Accent</dt><dd>Optional, learned once</dd></div>
-          <div><dt>Keyboard</dt><dd>Not needed</dd></div>
-        </dl>
+        </div>
       </div>
     </section>
 
@@ -151,18 +141,18 @@
     </section>
 
     <section class="live-band" id="live" aria-labelledby="live-title">
-      <div class="wrap">
-        <div class="intro">
-          <h2 class="big" id="live-title">Watch it work</h2>
+      <div class="wrap split">
+        <div class="rail">
+          <h2 class="big" id="live-title">Watch it <br>work</h2>
           <p>The real app on an ordinary device. Someone speaks, and the browser follows along.</p>
         </div>
-      </div>
       <figure class="live">
         <div class="player">
         <video id="demo" src="assets/demo.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="VoiceBrowser searching and opening pages from spoken commands"></video>
         <button class="sound" id="sound" aria-pressed="false">Turn sound on</button>
         </div>
       </figure>
+      </div>
     </section>
 
     <section id="accent" aria-labelledby="accent-title">
