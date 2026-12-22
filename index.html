@@ -20,7 +20,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500&family=Caveat:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=5">
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("pre")</script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
     {"@type": "Question", "name": "Does my voice get sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. Your speech is understood on your own device and nothing you say is uploaded."}},
@@ -34,19 +35,22 @@
 
   <header>
     <div class="wrap">
-      <a class="mark" href="./" aria-label="VoiceBrowser home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#100a05"/><g transform="translate(2.5 0)"><path d="M28 26v24l6.5-6.5 4.5 9.5 4.5-2-4.5-9.2h9z" fill="#dcf24f" stroke="#dcf24f" stroke-width="1.5" stroke-linejoin="round"/><path d="M18.5 26a9.5 9.5 0 0 1 9.5-9.5M11 26a17 17 0 0 1 17-17" fill="none" stroke="#dcf24f" stroke-width="3.6" stroke-linecap="round"/></g></svg>VoiceBrowser</a>
+      <div class="tape">
+        <a class="mark" href="./" aria-label="VoiceBrowser home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#100a05"/><g transform="translate(2.5 0)"><path d="M28 26v24l6.5-6.5 4.5 9.5 4.5-2-4.5-9.2h9z" fill="#dcf24f" stroke="#dcf24f" stroke-width="1.5" stroke-linejoin="round"/><path class="wave" d="M18.5 26a9.5 9.5 0 0 1 9.5-9.5" fill="none" stroke="#dcf24f" stroke-width="3.6" stroke-linecap="round"/><path class="wave" d="M11 26a17 17 0 0 1 17-17" fill="none" stroke="#dcf24f" stroke-width="3.6" stroke-linecap="round"/></g></svg><span>VoiceBrowser</span></a>
       <nav class="links" aria-label="Main">
         <a href="#features">Features</a>
         <a href="#how">How it works</a>
         <a href="#live">Watch it work</a>
         <a href="#faq">FAQs</a>
       </nav>
+      </div>
       <a class="btn small" href="#download">Free download</a>
     </div>
   </header>
 
   <main id="main">
     <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
       <div class="wrap">
         <h1 class="big" id="title" aria-label="Your voice runs the whole browser.">
           <span>Your voice</span>
@@ -63,7 +67,7 @@
           </div>
           <figure class="scene" aria-label="The VoiceBrowser app">
             <img src="assets/hero-app.jpg" alt="The VoiceBrowser app with Start talking and Customize to my voice">
-            <span class="ring" aria-hidden="true"></span>
+            <svg class="ring" viewBox="0 0 100 28" fill="none" stroke="currentColor" stroke-width="0.6" stroke-linecap="round" aria-hidden="true"><path d="M20 4.6C32 1.6 45 0.8 57 1 80 1.4 99 6.4 99 14 99 21.6 77 27 50 27 23 27 1 21.6 1 14 1 7.4 16 2.8 38 1.5"/></svg>
             <span class="note hand" aria-hidden="true"><svg viewBox="0 0 70 50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M64 6C46 6 22 14 10 40"/><path d="M8 28l2 13 11-6"/></svg>Press it and just talk</span>
           </figure>
         </div>
@@ -72,6 +76,7 @@
           <p>Your voice and your data never leave your device.</p>
         </div>
       </div>
+      <div class="hero-shade" aria-hidden="true"></div>
     </section>
 
     <section id="features" aria-labelledby="features-title">
@@ -130,7 +135,7 @@
           <button class="card" data-said="Open the fourth result"><img src="assets/card-article.jpg" alt="A travel article opened from the results"></button>
           <button class="card" data-said="Scroll down"><img src="assets/card-scroll.jpg" alt="The article scrolled further down"></button>
           <button class="card" data-said="Customize to my voice"><img src="assets/card-voice.jpg" alt="VoiceBrowser asking you to read a line aloud"></button>
-          <div class="ring" aria-hidden="true"></div>
+          <svg class="ring" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="0.4" aria-hidden="true"><circle cx="50" cy="50" r="49.5" transform="rotate(-90 50 50)"/></svg>
         </div>
         <div class="said-row">
           <button class="nav-btn" id="prev" aria-label="Previous screen">←</button>
@@ -141,6 +146,7 @@
     </section>
 
     <section class="live-band" id="live" aria-labelledby="live-title">
+      <div class="hold">
       <div class="wrap split">
         <div class="rail">
           <h2 class="big" id="live-title">Watch it <br>work</h2>
@@ -153,6 +159,7 @@
         </div>
       </figure>
       </div>
+      </div>
     </section>
 
     <section id="accent" aria-labelledby="accent-title">
@@ -163,7 +170,7 @@
           <span class="hand">Optional, and your recordings never leave your device</span>
         </div>
         <figure class="sheet" aria-label="The Customize to my voice screen">
-          <div class="row"><span>Read this aloud</span><span>Line 12 of 30</span></div>
+          <div class="row"><span>Read this aloud</span><span>Line <span id="line">12</span> of 30</span></div>
           <blockquote>“Search for jalebi near Hauz&nbsp;Khas”</blockquote>
           <ol>
             <li>Read 30 short lines aloud</li>
@@ -178,7 +185,10 @@
 
     <section class="final" id="download" aria-labelledby="download-title">
       <div class="wrap">
-        <h2 class="big" id="download-title">Say it.<br>Done.</h2>
+        <div class="final-top">
+          <h2 class="big" id="download-title"><span>Say it.</span><br><span>Done.</span></h2>
+          <p class="how-to">Download it, click install, and press start talking. That's it.</p>
+        </div>
         <div class="downloads">
           <article>
             <h3>Windows</h3>
@@ -227,6 +237,14 @@
     </div>
   </footer>
 
-  <script src="main.js"></script>
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="vendor/SplitText.min.js"></script>
+  <script src="vendor/DrawSVGPlugin.min.js"></script>
+  <script src="vendor/CustomEase.min.js"></script>
+  <script src="vendor/lenis.min.js"></script>
+  <script src="main.js?v=5"></script>
+  <script src="light.js?v=5"></script>
+  <script src="motion.js?v=5"></script>
 </body>
 </html>
