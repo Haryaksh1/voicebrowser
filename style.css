@@ -255,6 +255,7 @@ footer a:hover { color: var(--line); }
 .page p { color: var(--dim); max-width: 40em; font-size: 18px; }
 
 @media (max-width: 900px) {
+  .sheet { max-width: none; padding: 22px; }
   .links { display: none; }
   .hero h1 span { white-space: normal; }
   .hero h1 .gap { display: none; }
