@@ -94,15 +94,20 @@
   /* Hero. The light comes on, then the scroll flies the camera into the Start talking button */
   function hero() {
     const box = $(".hero"), wrap = $(".hero > .wrap"), app = $(".scene"), tl = gsap.timeline({ paused: true });
+    // The opening moves this inner layer, the scroll moves the outer one. On one element, a scroll that starts
+    // during the opening would remember it half faded and leave it like that at the top of the page
+    const inner = document.createElement("div");
+    inner.append(...app.childNodes);
+    app.append(inner);
     root.classList.remove("pre");
     tl.fromTo(L, { open: 0 }, { open: 1, duration: 2, ease: "power2.out" }, 0)
       .from(".hero-bg", { opacity: 0, duration: 1.6, ease: "power2.out" }, 0);
     $$("#title > span").forEach((l, i) => rise(tl, l, 0.15 + i * 0.09, { time: 1.05 }));
     tl.from(".lede", { opacity: 0, y: 18 }, 0.46)
       .from(".cta", { opacity: 0, y: 12 }, 0.56)
-      .from(app, { opacity: 0, y: 130, rotation: 7, duration: 1.3 }, 0.3)
+      .from(inner, { opacity: 0, y: 130, rotation: 9, duration: 1.3 }, 0.3)
       .from(".hero .ring path", { drawSVG: "0%", duration: 0.75, ease: "move" }, 1.05)
-      .from(".note", { clipPath: "inset(-20% 0% -20% 100%)", opacity: 0, duration: 0.7, ease: "power2.inOut" }, 1.35)
+      .from(".note", { clipPath: "inset(-20% 0% -20% 100%)", duration: 0.7, ease: "power2.inOut" }, 1.35)
       .from(".note path", { drawSVG: "0%", duration: 0.35, stagger: 0.25, ease: "power2.inOut" }, 1.4)
       .from(".corners p", { opacity: 0, duration: 0.7 }, 0.7);
 
