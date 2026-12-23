@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500&family=Caveat:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=7">
+  <link rel="stylesheet" href="style.css?v=8">
   <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("pre")</script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -35,188 +35,219 @@
 
   <header>
     <div class="wrap">
-      <div class="tape">
-        <a class="mark" href="./" aria-label="VoiceBrowser home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#100a05"/><g transform="translate(2.5 0)"><path d="M28 26v24l6.5-6.5 4.5 9.5 4.5-2-4.5-9.2h9z" fill="#dcf24f" stroke="#dcf24f" stroke-width="1.5" stroke-linejoin="round"/><path class="wave" d="M18.5 26a9.5 9.5 0 0 1 9.5-9.5" fill="none" stroke="#dcf24f" stroke-width="3.6" stroke-linecap="round"/><path class="wave" d="M11 26a17 17 0 0 1 17-17" fill="none" stroke="#dcf24f" stroke-width="3.6" stroke-linecap="round"/></g></svg><span>VoiceBrowser</span></a>
+      <a class="mark" href="./" aria-label="VoiceBrowser home"><svg class="logo" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#100a05"/><g transform="translate(2.5 0)"><path d="M28 26v24l6.5-6.5 4.5 9.5 4.5-2-4.5-9.2h9z" fill="#dcf24f" stroke="#dcf24f" stroke-width="1.5" stroke-linejoin="round"/><path class="wave" d="M18.5 26a9.5 9.5 0 0 1 9.5-9.5" fill="none" stroke="#dcf24f" stroke-width="3.6" stroke-linecap="round"/><path class="wave" d="M11 26a17 17 0 0 1 17-17" fill="none" stroke="#dcf24f" stroke-width="3.6" stroke-linecap="round"/></g></svg><span>VoiceBrowser</span></a>
       <nav class="links" aria-label="Main">
         <a href="#features">Features</a>
         <a href="#how">How it works</a>
         <a href="#live">Watch it work</a>
         <a href="#faq">FAQs</a>
       </nav>
-      </div>
       <a class="btn small" href="#download">Free download</a>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero">
-      <div class="hero-bg" aria-hidden="true"></div>
-      <div class="wrap">
-        <h1 class="big" id="title" aria-label="Your voice runs the whole browser.">
-          <span>Your voice</span>
-          <span>runs the <i class="gap"></i>whole</span>
-          <span>browser.</span>
-        </h1>
-        <div class="hero-low">
-          <div class="hero-copy">
-            <p class="lede">Install it and start talking. VoiceBrowser searches, opens, clicks and scrolls for you, from a quick search to several steps in a row. Everything happens on your own device.</p>
-            <div class="cta">
-              <a class="btn" href="#download">Free download</a>
-              <a class="textlink" href="#live">Watch it work</a>
+    <!-- The app window closes down into a typing cursor, and the cursor writes the headline -->
+    <section class="hero scene" aria-labelledby="title">
+      <div class="stage">
+        <p class="side side-l">Hands free browsing on Windows, Mac and Android.</p>
+        <a class="window" href="#how" aria-label="Press it and see one real request">
+          <span class="window-in">
+            <span class="glow"></span>
+            <span class="shots">
+              <img src="assets/card-home.jpg" alt="" class=on>
+              <img src="assets/card-ask.jpg" alt="">
+              <img src="assets/card-results.jpg" alt="">
+              <img src="assets/card-article.jpg" alt="">
+              <img src="assets/card-scroll.jpg" alt="">
+              <img src="assets/card-voice.jpg" alt="">
+            </span>
+            <span class="word" aria-hidden="true">VoiceBrowser</span>
+            <span class="ink"></span>
+          </span>
+        </a>
+        <p class="side side-r">Your voice and your data never leave your device.</p>
+        <p class="hand press" aria-hidden="true"><svg viewBox="0 0 70 50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M64 6C46 6 22 14 10 40"/><path d="M8 28l2 13 11-6"/></svg>Press it and just talk</p>
+        <h1 class="big rail" id="title" aria-label="Your voice runs the whole browser."><span class="rail-in" aria-hidden="true"><span class="w"><b>Y</b><b>o</b><b>u</b><b>r</b></span> <span class="w"><b>v</b><b>o</b><b>i</b><b>c</b><b>e</b></span> <span class="w"><b>r</b><b>u</b><b>n</b><b>s</b></span> <span class="w"><b>t</b><b>h</b><b>e</b></span> <span class="w"><b>w</b><b>h</b><b>o</b><b>l</b><b>e</b></span> <span class="w"><b>b</b><b>r</b><b>o</b><b>w</b><b>s</b><b>e</b><b>r</b><b>.</b></span><i class="caret"></i></span></h1>
+        <div class="after">
+          <p class="lede">Install it and start talking. VoiceBrowser searches, opens, clicks and scrolls for you, from a quick search to several steps in a row. Everything happens on your own device.</p>
+          <div class="cta">
+            <a class="btn" href="#download">Free download</a>
+            <a class="textlink" href="#live">Watch it work</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div id="features">
+      <!-- One promise lights up at a time -->
+      <section class="promises scene" aria-label="Private, offline and customizable">
+        <div class="stage">
+          <div class="wrap">
+            <article class="on">
+              <h2 class="big"><span>Private</span></h2>
+              <p>Your voice and your data never leave your device. VoiceBrowser understands you on your own device, uploads nothing you say and needs no account.</p>
+            </article>
+            <article>
+              <h2 class="big"><span>Offline</span></h2>
+              <p>Hearing you needs no internet, so it keeps working even with low connectivity or none at all.</p>
+            </article>
+            <article>
+              <h2 class="big"><span>Customizable</span></h2>
+              <p>It works for everyone. If you like, you can personalize it to your own accent. Those recordings stay on your device and never leave it.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- A glowing card opens to the whole screen, and one line runs through the four features -->
+      <section class="can scene" aria-labelledby="features-title">
+        <div class="stage">
+          <div class="sky" aria-hidden="true"><div class="glow"></div></div>
+          <div class="wrap">
+            <div class="can-top">
+              <h2 class="big" id="features-title">What it can do</h2>
+              <p>Ask for what you want, the way you would ask a friend sitting next to you. VoiceBrowser handles the browsing.</p>
+            </div>
+            <div class="panel">
+              <article>
+                <i class="bar" aria-hidden="true"></i>
+                <h3>Several steps in one go</h3>
+                <p><q>Open a new tab and search for paneer butter masala recipe</q> is one request. It works through every step for you.</p>
+              </article>
+              <article>
+                <i class="bar" aria-hidden="true"></i>
+                <h3>Fully hands free</h3>
+                <p>Open links, press buttons, fill in boxes and move through pages just by speaking. A real help for sore wrists, busy hands or anyone who finds typing hard.</p>
+              </article>
+              <article>
+                <i class="bar" aria-hidden="true"></i>
+                <h3>Speech on your device</h3>
+                <p>The speech model runs right on your own device instead of a distant server, so there is no cloud between you and your browser.</p>
+              </article>
+              <article>
+                <i class="bar" aria-hidden="true"></i>
+                <h3>Open source and transparent</h3>
+                <p>The full code is public on <a href="https://github.com/Haryaksh1/Experiments/tree/main/voice-browser">GitHub</a>. See exactly how it listens and what it does before you install it.</p>
+              </article>
             </div>
           </div>
-          <figure class="scene" aria-label="The VoiceBrowser app">
-            <img src="assets/hero-app.jpg" alt="The VoiceBrowser app with Start talking and Customize to my voice">
-            <svg class="ring" viewBox="0 0 100 28" fill="none" stroke="currentColor" stroke-width="0.6" stroke-linecap="round" aria-hidden="true"><path d="M20 4.6C32 1.6 45 0.8 57 1 80 1.4 99 6.4 99 14 99 21.6 77 27 50 27 23 27 1 21.6 1 14 1 7.4 16 2.8 38 1.5"/></svg>
-            <span class="note hand" aria-hidden="true"><svg viewBox="0 0 70 50" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M64 6C46 6 22 14 10 40"/><path d="M8 28l2 13 11-6"/></svg>Press it and just talk</span>
-          </figure>
         </div>
-        <div class="corners">
-          <p>Hands free browsing on Windows, Mac and Android.</p>
-          <p>Your voice and your data never leave your device.</p>
-        </div>
-      </div>
-      <div class="hero-shade" aria-hidden="true"></div>
-    </section>
+      </section>
+    </div>
 
-    <section id="features" aria-labelledby="features-title">
-      <div class="wrap">
-        <div class="split usp">
-          <article class="usp-main">
-            <h2 class="big">Private</h2>
-            <p>Your voice and your data never leave your device. VoiceBrowser understands you on your own device, uploads nothing you say and needs no account.</p>
-          </article>
-          <div class="pair">
-          <article>
-            <h3 class="big">Offline</h3>
-            <p>Hearing you needs no internet, so it keeps working even with low connectivity or none at all.</p>
-          </article>
-          <article>
-            <h3 class="big">Customizable</h3>
-            <p>It works for everyone. If you like, you can personalize it to your own accent. Those recordings stay on your device and never leave it.</p>
-          </article>
-          </div>
-        </div>
-        <div class="split">
-          <div class="rail">
-            <h2 class="big" id="features-title">What it <br>can do</h2>
-            <p>Ask for what you want, the way you would ask a friend sitting next to you. VoiceBrowser handles the browsing.</p>
-          </div>
-        <div class="features">
-          <article>
-            <h3>Several steps in one go</h3>
-            <p><q>Open a new tab and search for paneer butter masala recipe</q> is one request. It works through every step for you.</p>
-          </article>
-          <article>
-            <h3>Fully hands free</h3>
-            <p>Open links, press buttons, fill in boxes and move through pages just by speaking. A real help for sore wrists, busy hands or anyone who finds typing hard.</p>
-          </article>
-          <article>
-            <h3>Speech on your device</h3>
-            <p>The speech model runs right on your own device instead of a distant server, so there is no cloud between you and your browser.</p>
-          </article>
-          <article>
-            <h3>Open source and transparent</h3>
-            <p>The full code is public on <a href="https://github.com/Haryaksh1/Experiments/tree/main/voice-browser">GitHub</a>. See exactly how it listens and what it does before you install it.</p>
-          </article>
-        </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="arc" id="how" aria-label="Screens from one spoken request">
-      <div class="wrap">
-        <p class="hand arc-note">Swipe through one real request, screen by screen</p>
-        <div class="stage" id="stage" aria-roledescription="carousel" aria-label="Screens from VoiceBrowser">
-          <div class="disc" aria-hidden="true"></div>
-          <button class="card" data-said="Start talking"><img src="assets/card-home.jpg" alt="VoiceBrowser home screen with Start talking and Customize to my voice"></button>
-          <button class="card" data-said="Search for the best places to visit in Kerala"><img src="assets/card-ask.jpg" alt="VoiceBrowser hearing a spoken search"></button>
-          <button class="card" data-said="The results open"><img src="assets/card-results.jpg" alt="Search results for places to visit in Kerala"></button>
-          <button class="card" data-said="Open the fourth result"><img src="assets/card-article.jpg" alt="A travel article opened from the results"></button>
-          <button class="card" data-said="Scroll down"><img src="assets/card-scroll.jpg" alt="The article scrolled further down"></button>
-          <button class="card" data-said="Customize to my voice"><img src="assets/card-voice.jpg" alt="VoiceBrowser asking you to read a line aloud"></button>
-          <svg class="ring" viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-width="0.4" aria-hidden="true"><circle cx="50" cy="50" r="49.5" transform="rotate(-90 50 50)"/></svg>
-        </div>
-        <div class="said-row">
-          <button class="nav-btn" id="prev" aria-label="Previous screen">←</button>
-          <p class="big" id="said" aria-live="polite"></p>
-          <button class="nav-btn" id="next" aria-label="Next screen">→</button>
-        </div>
-      </div>
-    </section>
-
-    <section class="live-band" id="live" aria-labelledby="live-title">
-      <div class="hold">
-      <div class="wrap split">
-        <div class="rail">
-          <h2 class="big" id="live-title">Watch it <br>work</h2>
-          <p>The real app on an ordinary device. Someone speaks, and the browser follows along.</p>
-        </div>
-      <figure class="live">
-        <div class="player">
-        <video id="demo" src="assets/demo.mp4" poster="assets/poster.jpg" autoplay muted loop playsinline preload="metadata" aria-label="VoiceBrowser searching and opening pages from spoken commands"></video>
-        <button class="sound" id="sound" aria-pressed="false">Turn sound on</button>
-        </div>
-      </figure>
-      </div>
-      </div>
-    </section>
-
-    <section id="accent" aria-labelledby="accent-title">
-      <div class="wrap accent">
-        <div>
-          <h2 class="big" id="accent-title">Even better<br>with your voice</h2>
-          <p>VoiceBrowser works for everyone right away. If names like Indiranagar or Hauz Khas still trip it up, read a few short lines once and it tunes itself to your voice and accent, right on your device.</p>
-          <span class="hand">Optional, and your recordings never leave your device</span>
-        </div>
-        <figure class="sheet" aria-label="The Customize to my voice screen">
-          <div class="row"><span>Read this aloud</span><span>Line <span id="line">12</span> of 30</span></div>
-          <blockquote>“Search for jalebi near Hauz&nbsp;Khas”</blockquote>
-          <ol>
-            <li>Read 30 short lines aloud</li>
-            <li>It trains on your device</li>
-            <li>It understands your accent from then on</li>
+    <!-- Six screens in a stack. The open one folds away as the next one arrives -->
+    <section class="story scene" id="how" aria-label="Screens from one spoken request">
+      <div class="stage">
+        <div class="wrap">
+          <p class="hand story-note">Scroll through one real request, screen by screen</p>
+          <ol class="stack">
+            <li>
+              <button class="big fold" type="button" tabindex="-1" aria-hidden="true">Start talking</button>
+              <h3 class="big said">Start talking</h3>
+              <img src="assets/card-home.jpg" alt="VoiceBrowser home screen with Start talking and Customize to my voice">
+            </li>
+            <li>
+              <button class="big fold" type="button" tabindex="-1" aria-hidden="true">Search for the best places to visit in Kerala</button>
+              <h3 class="big said">Search for the best places to visit in Kerala</h3>
+              <img src="assets/card-ask.jpg" alt="VoiceBrowser hearing a spoken search">
+            </li>
+            <li>
+              <button class="big fold" type="button" tabindex="-1" aria-hidden="true">The results open</button>
+              <h3 class="big said">The results open</h3>
+              <img src="assets/card-results.jpg" alt="Search results for places to visit in Kerala">
+            </li>
+            <li>
+              <button class="big fold" type="button" tabindex="-1" aria-hidden="true">Open the fourth result</button>
+              <h3 class="big said">Open the fourth result</h3>
+              <img src="assets/card-article.jpg" alt="A travel article opened from the results">
+            </li>
+            <li>
+              <button class="big fold" type="button" tabindex="-1" aria-hidden="true">Scroll down</button>
+              <h3 class="big said">Scroll down</h3>
+              <img src="assets/card-scroll.jpg" alt="The article scrolled further down">
+            </li>
+            <li>
+              <button class="big fold" type="button" tabindex="-1" aria-hidden="true">Customize to my voice</button>
+              <h3 class="big said">Customize to my voice</h3>
+              <img src="assets/card-voice.jpg" alt="VoiceBrowser asking you to read a line aloud">
+            </li>
           </ol>
-          <p class="check"><i aria-hidden="true"></i>My recordings stay on this device</p>
-          <a class="btn ink" href="#download">Get VoiceBrowser</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- The cursor opens into the video -->
+    <section class="live scene" id="live" aria-labelledby="live-title">
+      <div class="stage">
+        <h2 class="big live-title" id="live-title"><span>Watch it</span> <span>work</span></h2>
+        <p class="live-note">The real app on an ordinary device. Someone speaks, and the browser follows along.</p>
+        <figure class="player">
+          <video id="demo" src="assets/demo.mp4" poster="assets/poster.jpg" muted loop playsinline preload="metadata" aria-label="VoiceBrowser searching and opening pages from spoken commands"></video>
+          <span class="ink" aria-hidden="true"></span>
+          <button class="sound" id="sound" aria-pressed="false">Turn sound on</button>
         </figure>
       </div>
     </section>
 
-    <section class="final" id="download" aria-labelledby="download-title">
-      <div class="wrap">
-        <div class="final-top">
-          <h2 class="big" id="download-title"><span>Say it.</span><br><span>Done.</span></h2>
-          <p class="how-to">Download it, click install, and press start talking. That's it.</p>
-        </div>
-        <div class="downloads">
-          <article>
-            <h3>Windows</h3>
-            <p>Windows 10 and 11. One installer, nothing else to set up.</p>
-            <details class="pick">
-              <summary class="btn">Free download</summary>
-              <div class="versions">
-                <a href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-v4/VoiceBrowser-Setup.exe">Version 1<small>The full release, out the longest.</small></a>
-                <a href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-beta/VoiceBrowser-windows-beta.exe">Version 2 <span>(Beta)</span><small>Uses less than half the RAM. Adds commands for tabs, video and zoom.</small></a>
-              </div>
-            </details>
-          </article>
-          <article>
-            <h3>Mac <span>(Beta)</span></h3>
-            <p>Macs with Apple silicon. Works in your own Safari. Right click and choose Open the first time.</p>
-            <a class="btn" href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-beta/VoiceBrowser-mac-beta.dmg">Free download</a>
-          </article>
-          <article>
-            <h3>Android <span>(Beta)</span></h3>
-            <p>Android 8 and newer. Allow installs from your browser when asked.</p>
-            <a class="btn" href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-beta/VoiceBrowser-android-beta.apk">Free download</a>
-          </article>
+    <section class="accent scene" id="accent" aria-labelledby="accent-title">
+      <div class="stage">
+        <div class="wrap">
+          <div class="accent-copy">
+            <h2 class="big" id="accent-title">Even better<br>with your voice</h2>
+            <p>VoiceBrowser works for everyone right away. If names like Indiranagar or Hauz Khas still trip it up, read a few short lines once and it tunes itself to your voice and accent, right on your device.</p>
+            <span class="hand">Optional, and your recordings never leave your device</span>
+          </div>
+          <figure class="sheet" aria-label="The Customize to my voice screen">
+            <div class="row"><span>Read this aloud</span><span>Line <span id="line">12</span> of 30</span></div>
+            <i class="meter" aria-hidden="true"></i>
+            <blockquote>“Search for jalebi near Hauz&nbsp;Khas”</blockquote>
+            <ol>
+              <li>Read 30 short lines aloud</li>
+              <li>It trains on your device</li>
+              <li>It understands your accent from then on</li>
+            </ol>
+            <p class="check"><i aria-hidden="true"></i>My recordings stay on this device</p>
+            <a class="btn ink-btn" href="#download">Get VoiceBrowser</a>
+          </figure>
         </div>
       </div>
     </section>
+
+    <section class="final" id="download" aria-labelledby="download-title">
+      <div class="wrap tiles">
+        <div class="tile tile-say">
+          <div class="glow" aria-hidden="true"></div>
+          <h2 class="big" id="download-title"><span>Say it.</span> <span>Done.</span></h2>
+          <p class="how-to">Download it, click install, and press start talking. That's it.</p>
+        </div>
+        <article class="tile tile-win">
+          <h3>Windows</h3>
+          <p>Windows 10 and 11. One installer, nothing else to set up.</p>
+          <details class="pick">
+          <summary class="btn">Free download</summary>
+          <div class="versions">
+            <a href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-v4/VoiceBrowser-Setup.exe">Version 1<small>The full release, out the longest.</small></a>
+            <a href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-beta/VoiceBrowser-windows-beta.exe">Version 2 <span>(Beta)</span><small>Uses less than half the RAM. Adds commands for tabs, video and zoom.</small></a>
+          </div>
+            </details>
+        </article>
+        <article class="tile">
+          <h3>Mac <span>(Beta)</span></h3>
+          <p>Macs with Apple silicon. Works in your own Safari. Right click and choose Open the first time.</p>
+          <a class="btn" href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-beta/VoiceBrowser-mac-beta.dmg">Free download</a>
+        </article>
+        <article class="tile">
+          <h3>Android <span>(Beta)</span></h3>
+          <p>Android 8 and newer. Allow installs from your browser when asked.</p>
+          <a class="btn" href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-beta/VoiceBrowser-android-beta.apk">Free download</a>
+        </article>
+      </div>
+    </section>
+
     <section id="faq" aria-labelledby="faq-title">
       <div class="wrap">
-        <div class="intro"><h2 class="big mid" id="faq-title">FAQs</h2></div>
+        <h2 class="big" id="faq-title">FAQs</h2>
         <div class="faq">
           <details><summary>My device warns that the app is from an unknown developer</summary><p>The app is new and not yet signed. On Windows, choose More info and then Run anyway. On a Mac, right click VoiceBrowser, choose Open, then Open again. On Android, allow installs from your browser when asked. You can read the full code on GitHub first.</p></details>
           <details><summary>Does my voice get sent anywhere?</summary><p>No. Your speech is understood on your own device. The lines you record to customize it stay in your own app folder.</p></details>
@@ -228,7 +259,6 @@
         </div>
       </div>
     </section>
-
   </main>
 
   <footer>
@@ -242,16 +272,14 @@
         <a href="https://www.linkedin.com/in/haryaksh-manuh-bhardwaj/">LinkedIn</a>
       </nav>
     </div>
+    <canvas id="dots" aria-hidden="true"></canvas>
   </footer>
 
   <script src="vendor/gsap.min.js"></script>
   <script src="vendor/ScrollTrigger.min.js"></script>
-  <script src="vendor/SplitText.min.js"></script>
-  <script src="vendor/DrawSVGPlugin.min.js"></script>
-  <script src="vendor/CustomEase.min.js"></script>
   <script src="vendor/lenis.min.js"></script>
-  <script src="main.js?v=6"></script>
-  <script src="light.js?v=5"></script>
-  <script src="motion.js?v=6"></script>
+  <script src="main.js?v=8"></script>
+  <script src="dots.js?v=8"></script>
+  <script src="motion.js?v=8"></script>
 </body>
 </html>
