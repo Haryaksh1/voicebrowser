@@ -362,7 +362,7 @@ html:not(.moving) .live-note { margin-top: 24px; }
 
   html:not(.moving) .hero .stage { grid-template-columns: minmax(0, 1fr); }
   .moving .side { left: var(--m); right: var(--m); max-width: none; translate: none; text-align: center; font-size: 19px; }
-  .moving .side-l { top: calc(50% - var(--s) / 2 - 64px); }
+  .moving .side-l { top: auto; bottom: calc(50% + var(--s) / 2 + 14px); }
   .moving .side-r { top: calc(50% + var(--s) / 2 + 52px); }
   .moving .press { left: 0; right: 0; margin: auto; top: calc(50% + var(--s) / 2 + 14px); }
   .moving .rail { left: 0; font-size: min(18.5vw, 13svh); line-height: 0.92; white-space: normal; }
@@ -400,3 +400,4 @@ html:not(.moving) .live-note { margin-top: 24px; }
   header .btn.small { font-size: 12px; padding: 10px; }
   header .btn.small::after { display: none; }
 }
+@media (max-width: 300px) { .mark { font-size: 0; } }
