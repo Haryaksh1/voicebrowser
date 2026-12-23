@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Instrument+Sans:wght@400;500&family=Caveat:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=5">
+  <link rel="stylesheet" href="style.css?v=6">
   <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("pre")</script>
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
@@ -193,7 +193,13 @@
           <article>
             <h3>Windows</h3>
             <p>Windows 10 and 11. One installer, nothing else to set up.</p>
-            <a class="btn" href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-v4/VoiceBrowser-Setup.exe">Free download</a>
+            <details class="pick">
+              <summary class="btn">Free download</summary>
+              <div class="versions">
+                <a href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-v4/VoiceBrowser-Setup.exe">Version 1</a>
+                <a href="https://github.com/Haryaksh1/Experiments/releases/download/voice-browser-beta/VoiceBrowser-windows-beta.exe">Version 2 <span>(Beta)</span></a>
+              </div>
+            </details>
           </article>
           <article>
             <h3>Mac <span>(Beta)</span></h3>
@@ -243,7 +249,7 @@
   <script src="vendor/DrawSVGPlugin.min.js"></script>
   <script src="vendor/CustomEase.min.js"></script>
   <script src="vendor/lenis.min.js"></script>
-  <script src="main.js?v=5"></script>
+  <script src="main.js?v=6"></script>
   <script src="light.js?v=5"></script>
   <script src="motion.js?v=5"></script>
 </body>

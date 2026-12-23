@@ -48,3 +48,18 @@ sound.addEventListener("click", () => {
   sound.setAttribute("aria-pressed", String(!video.muted));
   sound.textContent = video.muted ? "Turn sound on" : "Turn sound off";
 });
+
+/* The versions menu brings itself fully into view, and closes on a choice, a press outside it, or Escape */
+const pick = document.querySelector(".pick");
+if (pick) {
+  pick.addEventListener("toggle", () => {
+    const below = pick.lastElementChild.getBoundingClientRect().bottom + 24 - innerHeight;
+    if (!pick.open || below <= 0) return;
+    // motion.js holds this section still for a while, so scroll through what is left of that first
+    const pin = window.ScrollTrigger?.getAll().find((t) => t.pin?.contains(pick));
+    const held = pin ? Math.max(0, pin.end - scrollY) : 0;
+    scrollBy({ top: held + below, behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth" });
+  });
+  document.addEventListener("click", (e) => { if (!e.target.closest(".pick summary")) pick.open = false; });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && pick.open) { pick.open = false; pick.querySelector("summary").focus(); } });
+}
